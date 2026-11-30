@@ -51,9 +51,9 @@ TCP/IP üzerinden çalışan bir sunucu ve birden fazla istemciden oluşan sohbe
 
 *Sunucu ve bağlı istemciler*
 
-![İki istemci arasında sohbet](screenshots/ekran2.png)
+![İstemci penceresinde sohbet](screenshots/ekran2.png)
 
-*İki istemci arasında sohbet*
+*İstemci penceresinde sohbet*
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
